@@ -36,7 +36,7 @@ Plug 'yasuhiroki/gitU.vim'
 Plug 'yasuhiroki/wezterm.vim'
 
 " Tools & Navigation & Coding
-Plug 'thinca/vim-quickrun', { 'on': 'QuickRun' }
+Plug 'thinca/vim-quickrun'
 Plug 'ctrlpvim/ctrlp.vim'
 Plug 'junegunn/vim-easy-align'
 Plug 'bronson/vim-trailing-whitespace'
