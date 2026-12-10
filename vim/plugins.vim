@@ -19,7 +19,7 @@ endif
 call plug#begin('~/.vim/plugged')
 
 " Theme
-Plug 'altercation/vim-colors-solarized'
+Plug 'lifepillar/vim-solarized8'
 
 " Lint & LSP & Snippets
 Plug 'dense-analysis/ale'
