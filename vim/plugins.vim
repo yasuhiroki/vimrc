@@ -34,6 +34,7 @@ Plug 'yasuhiroki/gitU.vim'
 
 " Terminal
 Plug 'yasuhiroki/wezterm.vim'
+Plug 'yasuhiroki/rex.vim'
 
 " Tools & Navigation & Coding
 Plug 'thinca/vim-quickrun'
@@ -95,6 +96,23 @@ call plug#end()
 "==============================================================================
 " Plugin Configurations
 "==============================================================================
+
+"------------------------------------------------------------------------------
+" Terminal
+"------------------------------------------------------------------------------
+nmap <leader>et <Plug>(rex-target)
+nmap <leader>ef <Plug>(rex-send-file)
+nmap <leader>el <Plug>(rex-send-line)
+xmap <leader>el <Plug>(rex-send-line)
+xmap <leader>ex <Plug>(rex-send-text)
+xmap <leader>es <Plug>(rex-send-snippet)
+nmap <leader>ea <Plug>(rex-ask)
+xmap <leader>ea <Plug>(rex-ask)
+xmap <leader>eA <Plug>(rex-ask-snippet)
+nmap <leader>ec <Plug>(rex-capture)
+nmap <leader>eo <Plug>(rex-focus)
+nmap <leader>ek <Plug>(rex-send-interrupt)
+
 
 "------------------------------------------------------------------------------
 " ALE
